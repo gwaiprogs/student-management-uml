@@ -1,0 +1,23 @@
+@startuml
+class Student {
+  - studentID : int
+  - name : String
+  - email : String
+  + enrollCourse()
+  + viewGrades()
+}
+
+class Course {
+  - courseID : int
+  - courseName : String
+  - credits : int
+}
+
+class Enrollment {
+  - enrollmentDate : Date
+  - grade : String
+}
+
+Student "1" -- "*" Enrollment
+Course "1" -- "*" Enrollment
+@enduml
